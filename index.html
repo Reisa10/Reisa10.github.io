@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joaquin Zachary L. Dorongon | IT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING SCREEN (hidden by script.js) -->
+  <div id="loader"><p>SYSTEM INITIALIZING<span class="dots">...</span></p><div class="load-bar"><span></span></div></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">&lt;ZAC/&gt;</a>
+    <button id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" aria-label="Switch dark/light mode">Light</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- A. HOME -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="status"><span class="dot"></span> Currently learning: Python, Java, C# and Godot</p>
+        <h1>Joaquin Zachary L. Dorongon</h1>
+        <p class="roles">I am <span id="typing"></span><span class="cursor">|</span></p>
+        <p>2nd-year BSIT student at PUP San Pedro. I like turning ideas into useful projects, one line of code at a time.</p>
+        <div class="buttons">
+          <a href="#projects" class="btn">Explore My Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <!-- Player card -->
+      <aside class="player-card">
+        <!-- Put your photo in assets/Picture.jpeg -->
+        <img src="assets/Picture.jpeg" alt="Photo of Joaquin" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder">PHOTO</div>
+        <h3>Player Profile</h3>
+        <p class="muted">Zac / Quin</p>
+        <ul class="stats">
+          <li>Class <b>BSIT Student</b></li>
+          <li>Level <b>Year 2</b></li>
+          <li>Role <b>Programmer | Student Leader</b></li>
+          <li>Side quests <b>Gaming, Music, Walking</b></li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- B. ABOUT -->
+    <section id="about" class="reveal">
+      <h2 class="title">// About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>Hello! I am <b>Joaquin Zachary L. Dorongon</b>, also known as Zac or Quin. I am a 20-year-old Information Technology student interested in programming, technology, leadership, and creative problem-solving.</p>
+          <p>Through school, I have improved my technical skills and also my ability to communicate, work with different people, organize activities, and take responsibility as a student leader.</p>
+          <p>My current programming interests are <b>Python, Java, C#, and Godot</b>, plus prompt engineering. Outside school, I enjoy gaming, listening to music, walking, and eating.</p>
+          <p>I believe continuous learning, meaningful experiences, and helping others lead to personal growth.</p>
+        </div>
+        <div class="card">
+          <h3>Quick Info</h3>
+          <ul class="stats">
+            <li>Birthday <b>September 10, 2006</b></li>
+            <li>Location <b>San Pedro, Laguna</b></li>
+            <li>Interests <b>Gaming, Music, Walking, Eating</b></li>
+            <li>Goal <b>To become a successful Game Developer and grow in the field of IT</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. SKILLS -->
+    <section id="skills" class="reveal">
+      <h2 class="title">// Skills</h2>
+      <div class="skill-groups">
+        <div class="card">
+          <h3>Programming</h3>
+          <div class="skill" data-level="35"><span>HTML</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="20"><span>CSS</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="25"><span>JavaScript</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="50"><span>Python</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="45"><span>Java</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="20"><span>C#</span><div class="bar"><i></i></div></div>
+        </div>
+        <div class="card">
+          <h3>Technical</h3>
+          <div class="skill" data-level="30"><span>Basic Web Development</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="45"><span>Basic Programming</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="50"><span>Godot (game dev)</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="60"><span>Prompt Engineering</span><div class="bar"><i></i></div></div>
+        </div>
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <div class="skill" data-level="70"><span>Communication</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="70"><span>Teamwork</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="75"><span>Leadership</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="55"><span>Time Management</span><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="60"><span>Problem-Solving</span><div class="bar"><i></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. PROJECTS -->
+    <section id="projects" class="reveal">
+      <h2 class="title">// Projects</h2>
+      <div class="project-grid">
+        <article class="card project">
+          <img class="shot-img" src="assets/PersonalWebpage.png" alt="Screenshot of my Personal Webpage">
+          <h3>Personal Webpage</h3>
+          <p>My first personal website, built with HTML and CSS.</p>
+          <div class="more"><p class="tags">HTML</p><a class="btn small" href="https://github.com/Reisa10/Personal-HTML-Webpage">View Project</a> <a class="btn btn-outline small" href="https://github.com/Reisa10/Personal-HTML-Webpage/blob/main/PersonalPage.html">Source Code</a></div>
+        </article>
+        <article class="card project">
+          <img class="shot-img" src="assets/HRApplicantSystem.png" alt="Screenshot of my Personal Webpage">
+          <h3>HR Applicant System</h3>
+          <p>A basic interactive HR applicant management system.</p>
+          <div class="more"><p class="tags">C#</p><a class="btn small" href="https://github.com/Reisa10/HRApplicantSystem">View Project</a> <a class="btn btn-outline small" href="https://github.com/Reisa10/HRApplicantSystem/tree/master/HRApplicantSystem">Source Code</a></div>
+        </article>
+        <article class="card project">
+          <img class="shot-img" src="assets/SIKAPTalaGameJam2026.png" alt="Screenshot of SIKAPTala Game Jam 2026">
+          <h3>SIKAPTala Game Jam 2026</h3>
+          <p>As It Isn't: A 2D Pixel Game about how we don't see things as they are</p>
+          <div class="more"><p class="tags">Godot</p><a class="btn small" href="https://github.com/kmromano-try/team-explicit-game-jam-2026">View Project</a> <a class="btn btn-outline small" href="https://github.com/kmromano-try/team-explicit-game-jam-2026">Source Code</a></div>
+        </article>
+        <article class="card project">
+          <div class="shot">Screenshot placeholder</div>
+          <h3>Tetris Java</h3>
+          <p>A simple implementation of the classic Tetris game in Java.</p>
+          <div class="more"><p class="tags">Java</p><a class="btn small" href="https://github.com/Reisa10/Tetris-Java">View Project</a> <a class="btn btn-outline small" href="https://github.com/Reisa10/Tetris-Java">Source Code</a></div>
+        </article>
+        <article class="card project">
+          <div class="shot">Coming soon</div>
+          <h3>Future Projects</h3>
+          <p>More programming projects will be added here.</p>
+          <div class="more"><p class="tags todo">[Add your next project]</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- E. EDUCATION -->
+    <section id="education" class="reveal">
+      <h2 class="title">// Education</h2>
+      <div class="timeline">
+        <div class="item current"><h3>Polytechnic University of the Philippines - San Pedro Campus</h3><p>BSIT, 2nd year (present)</p><p class="muted">National Road, Brgy. United Bayanihan</p></div>
+        <div class="item"><h3>IETI College of Science and Technology</h3><p>Senior High School, August 2023 - 2025</p><p class="muted">Brgy. Magsaysay, San Pedro, Laguna</p></div>
+        <div class="item"><h3>San Pedro Relocation Center National High School</h3><p>Junior High School, 2019 - 2023</p><p class="muted">Imelda Avenue, San Pedro</p></div>
+        <div class="item"><h3>Merit Winners Academy</h3><p>Elementary, 2012 - 2019</p><p class="muted">Brgy. Bayan-Bayanan, San Pedro, Laguna</p></div>
+      </div>
+    </section>
+
+    <!-- F. ACHIEVEMENTS -->
+    <section id="achievements" class="reveal">
+      <h2 class="title">// Achievements &amp; Activities</h2>
+      <div class="tabs">
+        <button class="tab active" data-tab="t1">Leadership</button>
+        <button class="tab" data-tab="t2">Senior High</button>
+        <button class="tab" data-tab="t3">Junior High</button>
+        <button class="tab" data-tab="t4">Elementary</button>
+        <button class="tab" data-tab="t5">Activities</button>
+      </div>
+      <div class="card panel active" id="t1"><ul>
+        <li>EXPLICIT (Explorers in Communication and Information Technologies) Assistant Secretary (2025-2026)</li>
+        <li>2nd Year Class Vice President (2026-2027)</li>
+        <li>NSTP President (2025-2026)</li>
+        <li>Supreme Student Government (SSG) Grade 12 ICT Governor</li>
+        <li>Grade 12 Class President (2024-2025)</li>
+        <li>Grade 7 Class Auditor (2019-2020)</li>
+        <li>Grade 6 Class President (2018-2019)</li>
+        <li>Grade 5 Class Vice President (2017-2018)</li></ul></div>
+      <div class="card panel" id="t2"><ul>
+        <li>Service Award - SSG Grade 12 Governor</li>
+        <li>Outstanding Performance in Contact Center Services (2024-2025)</li>
+        <li>Conduct Awardee - Grade 12 (2024-2025)</li>
+        <li>With High Honors - Grade 12 (2024-2025)</li>
+        <li>Perfect Attendance Awardee - Grade 11 (2023-2024)</li>
+        <li>With High Honors - Grade 11 (2023-2024)</li></ul></div>
+      <div class="card panel" id="t3"><ul>
+        <li>Honor Student - Grade 10 (2022-2023)</li>
+        <li>Academic Achiever - Grades 8-9 (2020-2022)</li>
+        <li>Honor Student - Grade 7 (2019-2020)</li></ul></div>
+      <div class="card panel" id="t4"><ul>
+        <li>Consistent Honor Student, Grade 1-6 (2013-2019)</li>
+        <li>Grade 6 Loyalty Award (2018-2019)</li>
+        <li>Grade 4 District Quiz Bee Representative - AP (2016-2017)</li>
+        <li>Grade 4 Speller of the Year (2016-2017)</li>
+        <li>Grade 1 Pinakamahusay sa Filipino (2013-2014)</li>
+        <li>1st Honor of Preparatory (2012-2013)</li>
+        <li>Jollibee BidaKid Award (2012-2013)</li>
+        <li>Mayor Calixto R. Cataquiz Academic Excellence Award (2012-2013)</li>
+        <li>Congressional Medal Award (2012-2013)</li>
+        <li>Hon. Allan Mark V. Villena Academic Excellence Award (2012-2013)</li>
+        <li>Governor Jeorge Ejercito Estregan Bagong Laguna Academic Excellence Awardee (2012-2013)</li>
+        <li>Preparatory Scientist of the Year (2012-2013)</li>
+        <li>Preparatory Best in Reading and Speech (2012-2013)</li></ul></div>
+      <div class="card panel" id="t5"><ul>
+        <li>SIKAPTala (Siklab ng Impormasyon, Kompyuter, at Algoritmo Patungo sa mga Tala) Game Jam 2026</li>
+        <li>Grade 6 - 2nd Place Chess (2018-2019)</li>
+        <li>Grade 6 - Darts Champion (2018-2019)</li>
+        <li>Grade 6 - Balagtasan Champion (2018-2019)</li>
+        <li>Grade 5 - Boy Scout (2017)</li>
+        <li>Grade 4 - 2nd Place Balagtasan (2016-2017)</li>
+        <li class="todo">[Fill in: seminars, workshops, community involvement]</li></ul></div>
+    </section>
+
+    <!-- G. CONTACT -->
+    <section id="contact" class="reveal">
+      <h2 class="title">// Contact Me</h2>
+      <div class="about-grid">
+        <div class="card">
+          <p>Email: <a href="mailto:joaquinzacharydorongon@gmail.com">joaquinzacharydorongon@gmail.com</a></p>
+          <p><a href="https://docs.google.com/document/d/1FeO4wKVjaE_8XPaOamWQe4iaHp_nPLqp4zu6gNJmp-k/edit?usp=sharing" target="_blank" rel="noopener">View My Resume</a></p>
+          <p>GitHub: <a href="https://github.com/Reisa10" target="_blank" rel="noopener">https://github.com/Reisa10</a></p>
+          <p>Facebook: <a href="https://www.facebook.com/zarseiiesray" target="_blank" rel="noopener">https://www.facebook.com/zarseiiesray</a></p>
+        </div>
+        <form id="contactForm" class="card" novalidate>
+          <label>Name <input type="text" id="name"></label>
+          <label>Email <input type="email" id="email"></label>
+          <label>Message <textarea id="message" rows="4"></textarea></label>
+          <p id="formMsg" role="alert"></p>
+          <button type="submit" class="btn">Send Message</button>
+          <p class="muted small-note">Demo form: it only checks your input. To send real messages, it needs a backend or an email service.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Joaquin Zachary L. Dorongon</footer>
+  <button id="topBtn" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
