@@ -1,19 +1,19 @@
 /* ===== COLORS ===== */
 :root {
-  --bg: #0b0f1a;
-  --card: #131a2b;
-  --text: #dbe4f0;
-  --muted: #8493ad;
-  --neon: #00f0c8;     
-  --neon2: #8a5cff;    
-  --border: #24304a;
+  --bg: #0d0a1f;
+  --card: #171233;
+  --text: #e8e3ff;
+  --muted: #8f86c0;
+  --neon: #ff3cac;
+  --neon2: #28d7ff;
+  --border: #2d2560;
   --font: "Segoe UI", Roboto, Arial, sans-serif;
   --mono: "Consolas", "Courier New", monospace;
 }
 
 body.light {
-  --bg: #f3f6fb; --card: #ffffff; --text: #1b2433;
-  --muted: #5b6880; --neon: #008f78; --neon2: #6a3de0; --border: #cfd8e6;
+  --bg: #faf6ec; --card: #ffffff; --text: #2a2210;
+  --muted: #6e6248; --neon: #b36b00; --neon2: #c2341a; --border: #e0d6bd;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -24,7 +24,6 @@ ul { padding-left: 1.2rem; }
 li { margin-bottom: .4rem; }
 section { max-width: 1050px; margin: 0 auto; padding: 4rem 1.2rem; }
 .muted { color: var(--muted); }
-.todo { color: #ffb347; font-style: italic; }   /* things you still need to fill in */
 :focus-visible { outline: 2px solid var(--neon); outline-offset: 2px; }
 
 /* ===== LOADER ===== */
